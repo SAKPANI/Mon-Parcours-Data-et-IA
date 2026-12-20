@@ -12,7 +12,7 @@
 
 Les congés de Noël sont pour moi une occasion de consacrer du temps à l'apprentissage et à la découverte de nouveaux domaines de l'intelligence artificielle.
 
-Après mes premières expériences en **Python, analyse de données et Machine Learning avec Scikit-learn**, j'ai envie d'élargir progressivement mes connaissances.
+Après mes premières expériences en **Python, analyse de données et Machine Learning (avec Scikit-learn)**, j'ai envie d'élargir progressivement mes connaissances.
 
 Je souhaite commencer par le **NLP (traitement automatique du langage naturel)**. Ce choix est également lié à un projet que je réalise en équipe au sein du Club Génie Informatique de l'ENP : un système de recommandation de livres techniques destiné aux étudiants.
 
