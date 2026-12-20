@@ -104,7 +104,7 @@ Ce dépôt sera régulièrement enrichi avec de nouveaux exercices, notebooks, e
 
 ## 🤝 Me retrouver
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connectons--nous-blue?style=for-the-badge&logo=linkedin)](TON_LIEN_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connectons--nous-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/paguiyedou-sakpani-8b716438b/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-SAKPANI-black?style=for-the-badge&logo=github)](https://github.com/SAKPANI)
 ---
