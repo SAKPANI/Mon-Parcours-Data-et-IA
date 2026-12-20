@@ -105,8 +105,12 @@ Ce dépôt sera régulièrement enrichi avec de nouveaux exercices, notebooks, e
 ## 🤝 Me retrouver
 
 - **GitHub :** [@SAKPANI](https://github.com/SAKPANI)
-- **Dépôt :** [Mon-Parcours-Data-et-IA](https://github.com/SAKPANI/Formation-Data-Science-et-IA)
+- **Dépôt :** [Mon-Parcours-Data-et-IA](https://github.com/SAKPANI/Mon-Parcours-Data-et-IA)
+## 🤝 Me retrouver
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connectons--nous-blue?style=for-the-badge&logo=linkedin)](TON_LIEN_LINKEDIN)
+
+[![GitHub](https://img.shields.io/badge/GitHub-SAKPANI-black?style=for-the-badge&logo=github)](https://github.com/SAKPANI)
 ---
 
 ⭐ *Merci de visiter mon dépôt. N'hésitez pas à suivre mon évolution !*
