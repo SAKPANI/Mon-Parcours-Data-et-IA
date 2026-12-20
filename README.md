@@ -105,7 +105,7 @@ Ce dépôt sera régulièrement enrichi avec de nouveaux exercices, notebooks, e
 ## 🤝 Me retrouver
 
 - **GitHub :** [@SAKPANI](https://github.com/SAKPANI)
-- **Dépôt :** [Formation-Data-Science-et-IA](https://github.com/SAKPANI/Formation-Data-Science-et-IA)
+- **Dépôt :** [Mon-Parcours-Data-et-IA](https://github.com/SAKPANI/Formation-Data-Science-et-IA)
 
 ---
 
