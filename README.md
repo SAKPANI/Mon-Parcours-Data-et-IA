@@ -1,4 +1,4 @@
-# 🚀 Formation — Data Science & Intelligence Artificielle
+# Formation Data Science & Intelligence Artificielle
 
 > **Learning today, building tomorrow.**  
 > Mon espace personnel pour apprendre, expérimenter et progresser dans les domaines de la Data Science et de l'Intelligence Artificielle.
@@ -127,4 +127,4 @@ Ce dépôt sera régulièrement enrichi avec de nouveaux exercices, notebooks, e
 ⭐ Merci de visiter mon dépôt et de suivre mon évolution
 
 **SAKPANI Paguiyedou**  
-*Étudiant en Intelligence Artificielle & Big Data ENP de lomé | Passionné par la Data Science, le Machine Learning et l'IA.*
+*Étudiant en Intelligence Artificielle & Big Data l' à ENP de lomé | Passionné par la Data Science, le Machine Learning et l'IA.*
