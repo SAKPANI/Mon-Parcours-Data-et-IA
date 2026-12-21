@@ -1,0 +1,23 @@
+# Environnements virtuels
+nlp_env/
+.venv/
+venv/
+env/
+
+# Fichiers inutiles Jupyter Notebook
+.ipynb_checkpoints/
+*-jvsc-*.ipynb
+
+# Fichiers cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Configuration VS Code et système
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Variables d'environnement et secrets
+.env
