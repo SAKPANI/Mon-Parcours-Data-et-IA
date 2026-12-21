@@ -123,7 +123,7 @@ Ce dépôt sera régulièrement enrichi avec de nouveaux exercices, notebooks, e
 
 ---
 
-⭐ Merci de visiter mon dépôt et de suivre mon évolution !
+⭐ Merci de visiter mon dépôt et de suivre mon évolution
 
 **SAKPANI Paguiyedou**  
-*Étudiant en Intelligence Artificielle & Big Data | Passionné par la Data Science, le Machine Learning et l'IA.*
+*Étudiant en Intelligence Artificielle & Big Data ENP de lomé | Passionné par la Data Science, le Machine Learning et l'IA.*
